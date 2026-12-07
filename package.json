@@ -1,6 +1,6 @@
 {
   "name": "basic-auth-filler",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Fills in saved logins for HTTP Basic Auth",
   "license": "Unlicense",
