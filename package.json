@@ -1,0 +1,56 @@
+{
+  "name": "basic-auth-filler",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Fills in saved logins for HTTP Basic Auth",
+  "license": "Unlicense",
+  "author": "Brawl345",
+  "repository": {
+    "url": "https://github.com/Brawl345/Basic-Auth-Filler"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "build-for-amo": "npm run build:firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "postinstall": "wxt prepare",
+    "check": "npm run lint:types && npm run lint:code && npm run lint:format && npm test && npm run lint:ext",
+    "lint:types": "wxt prepare && vue-tsc --noEmit",
+    "lint:code": "oxlint",
+    "lint:code-fix": "oxlint --fix",
+    "lint:format": "oxfmt --check",
+    "lint:ext": "npm run build:firefox && web-ext lint --no-config-discovery --self-hosted -s .output/firefox",
+    "format": "oxfmt",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "release": "tsx scripts/release.ts"
+  },
+  "dependencies": {
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@vue/test-utils": "2.6.0",
+    "@wxt-dev/module-vue": "1.0.3",
+    "happy-dom": "21.0.4",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "vue-tsc": "3.4.1",
+    "web-ext": "10.9.0",
+    "wxt": "0.21.5"
+  },
+  "release": {
+    "channel": "github",
+    "browsers": [
+      "chrome",
+      "firefox"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "extensionName": { "message": "Basic Auth Filler" },
+  "extensionDescription": { "message": "Fills in saved logins for HTTP Basic Auth" },
+  "optionsTitle": { "message": "Basic Auth logins" },
+  "siteLabel": { "message": "Website" },
+  "usernameLabel": { "message": "Username" },
+  "passwordLabel": { "message": "Password" },
+  "showPassword": { "message": "Show password" },
+  "hidePassword": { "message": "Hide password" },
+  "add": { "message": "Add" },
+  "save": { "message": "Save" },
+  "cancel": { "message": "Cancel" },
+  "alreadySaved": { "message": "There's already a login for this site." },
+  "edit": { "message": "Edit" },
+  "delete": { "message": "Delete" },
+  "emptyList": { "message": "No logins saved yet." },
+  "invalidSite": { "message": "Enter an http or https address." },
+  "permissionDenied": { "message": "The login can't be filled in without access to this site." },
+  "insecureWarning": { "message": "This site uses http, so the password travels unencrypted." },
+  "noAccess": { "message": "No access" },
+  "grantAccess": { "message": "Allow" }
+}

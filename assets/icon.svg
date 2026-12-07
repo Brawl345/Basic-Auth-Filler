@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <g id="key" fill-rule="evenodd">
+      <path d="M34 40a24 24 0 1 1 0 48a24 24 0 1 1 0-48Zm0 15a9 9 0 1 0 0 18a9 9 0 1 0 0-18Z"/>
+      <rect x="52" y="56" width="66" height="16" rx="4"/>
+      <path d="M99 64H118V84A9.5 9.5 0 0 1 99 84Z M108.5 76a4.5 4.5 0 1 0 0 9a4.5 4.5 0 1 0 0-9Z"/>
+      <path d="M76 64H99V86A11.5 11.5 0 0 1 76 86Z M87.5 77a5 5 0 1 0 0 10a5 5 0 1 0 0-10Z"/>
+    </g>
+  </defs>
+  <g transform="rotate(-45 64 64) translate(-1 -4)">
+    <use href="#key" fill="#6b4300" stroke="#6b4300" stroke-width="9" stroke-linejoin="round"/>
+    <use href="#key" fill="#ffc21a"/>
+  </g>
+</svg>
