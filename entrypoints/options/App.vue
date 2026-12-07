@@ -48,7 +48,13 @@ async function load(): Promise<void> {
 }
 
 async function write(next: Logins): Promise<void> {
-  await browser.storage.local.set({ [STORAGE_KEY]: next });
+  const plain: Logins = Object.fromEntries(
+    Object.entries(next).map(([origin, login]) => [
+      origin,
+      { username: login.username, password: login.password },
+    ]),
+  );
+  await browser.storage.local.set({ [STORAGE_KEY]: plain });
   await load();
 }
 

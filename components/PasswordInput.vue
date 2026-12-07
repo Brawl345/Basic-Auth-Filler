@@ -35,6 +35,12 @@ defineExpose({ hide: () => (visible.value = false) });
 
 input {
   padding-right: 36px;
+  /* Hides Firefox's own reveal button (layout.forms.reveal-password-button.enabled). */
+  appearance: textfield;
+}
+
+input::-ms-reveal {
+  display: none;
 }
 
 button {
